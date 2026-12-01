@@ -32,7 +32,7 @@ const LiquiInfobox = () => {
       <div className="p-3 flex flex-col gap-2">
         <div className="flex">
           <div className="w-[100px] font-semibold text-gray-400">Name:</div>
-          <div className="flex-1 font-semibold text-white">Van Navarez</div>
+          <div className="flex-1 font-semibold text-white">Van Rianne</div>
         </div>
         <div className="flex">
           <div className="w-[100px] font-semibold text-gray-400">Nationality:</div>
