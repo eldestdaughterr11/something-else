@@ -1,5 +1,86 @@
 import React from 'react';
 
+const ACHIEVEMENTS = [
+  {
+    date: '2026-08-01',
+    place: '4th',
+    placeClass: 'text-[#cd7f32] bg-[#cd7f32]/10',
+    tier: 'S-Tier',
+    tournament: 'MLBB Mid Season Cup 2026',
+    team: 'FLCN',
+    teamLogo: '/logos/falcons.png',
+    score: '0 : 3',
+    opponent: 'ONIC ID',
+    opponentLogo: '/logos/onic.png',
+    prize: '$150,000',
+  },
+  {
+    date: '2026-05-31',
+    place: '2nd',
+    placeClass: 'text-[#c0c0c0] bg-[#c0c0c0]/10',
+    tier: 'A-Tier',
+    tournament: 'MPL Philippines Season 17',
+    team: 'FLCN',
+    teamLogo: '/logos/falcons.png',
+    score: '2 : 4',
+    opponent: 'TLPH',
+    opponentLogo: '/logos/tl.png',
+    prize: '$31,560',
+  },
+  {
+    date: '2026-01-15',
+    place: '1st',
+    placeClass: 'text-[#ffd700] bg-[#ffd700]/10',
+    tier: 'S-Tier',
+    tournament: 'MPL ASEAN Champions Cup',
+    team: 'TLID',
+    teamLogo: '/logos/tl.png',
+    score: '4 : 1',
+    opponent: 'ONIC PH',
+    opponentLogo: '/logos/onic.png',
+    prize: '$100,000',
+  },
+  {
+    date: '2025-12-23',
+    place: '1st',
+    placeClass: 'text-[#ffd700] bg-[#ffd700]/10',
+    tier: 'S-Tier',
+    tournament: 'Games of the Future 2025',
+    team: 'TLID',
+    teamLogo: '/logos/tl.png',
+    score: '4 : 0',
+    opponent: 'ONIC ID',
+    opponentLogo: '/logos/onic.png',
+    prize: '$1,000,000',
+  },
+  {
+    date: '2025-09-07',
+    place: '1st',
+    placeClass: 'text-[#ffd700] bg-[#ffd700]/10',
+    tier: 'A-Tier',
+    tournament: 'APAC Predator MLBB Cup 2025',
+    team: 'TLID',
+    teamLogo: '/logos/tl.png',
+    score: '4 : 2',
+    opponent: 'ONIC PH',
+    opponentLogo: '/logos/onic.png',
+    prize: '$65,000',
+  },
+  {
+    date: '2025-05-18',
+    place: '1st',
+    placeClass: 'text-[#ffd700] bg-[#ffd700]/10',
+    tier: 'B-Tier',
+    tournament: 'MDL Philippines Season 5',
+    team: 'TLAC',
+    teamLogo: '/logos/tl.png',
+    score: '4 : 2',
+    opponent: 'RSGI',
+    opponentLogo: '/logos/rsgi.png',
+    prize: '$20,000',
+  },
+];
+
 const LiquiContent = () => {
   return (
     <div className="flex-1 min-w-0 pb-20">
@@ -150,69 +231,51 @@ const LiquiContent = () => {
             <thead>
               <tr className="bg-[#1a3b68] text-white">
                 <th className="p-2 border-r border-[#2b2d31]">Date</th>
-                <th className="p-2 border-r border-[#2b2d31]">Place</th>
+                <th className="p-2 border-r border-[#2b2d31] text-center">Place</th>
                 <th className="p-2 border-r border-[#2b2d31]">Tier</th>
                 <th className="p-2 border-r border-[#2b2d31]">Tournament</th>
                 <th className="p-2 border-r border-[#2b2d31]">Team</th>
                 <th className="p-2 border-r border-[#2b2d31]">Result</th>
-                <th className="p-2">Prize</th>
+                <th className="p-2 text-right">Prize</th>
               </tr>
             </thead>
             <tbody className="liqui-bg-panel text-gray-300">
-              <tr className="border-t border-[#2b2d31] hover:bg-[#2a2d32]">
-                <td className="p-2 border-r border-[#2b2d31]">2026-08-01</td>
-                <td className="p-2 border-r border-[#2b2d31] font-bold text-[#cd7f32] bg-[#cd7f32]/10">4th</td>
-                <td className="p-2 border-r border-[#2b2d31]">S-Tier</td>
-                <td className="p-2 border-r border-[#2b2d31] liqui-link text-white">MLBB Mid Season Cup 2026</td>
-                <td className="p-2 border-r border-[#2b2d31]">FLCN</td>
-                <td className="p-2 border-r border-[#2b2d31] text-center">0 : 3</td>
-                <td className="p-2 text-right font-mono">$150,000</td>
-              </tr>
-              <tr className="border-t border-[#2b2d31] hover:bg-[#2a2d32]">
-                <td className="p-2 border-r border-[#2b2d31]">2026-05-31</td>
-                <td className="p-2 border-r border-[#2b2d31] font-bold text-[#c0c0c0] bg-[#c0c0c0]/10">2nd</td>
-                <td className="p-2 border-r border-[#2b2d31]">A-Tier</td>
-                <td className="p-2 border-r border-[#2b2d31] liqui-link text-white">MPL Philippines Season 17</td>
-                <td className="p-2 border-r border-[#2b2d31]">FLCN</td>
-                <td className="p-2 border-r border-[#2b2d31] text-center">2 : 4</td>
-                <td className="p-2 text-right font-mono">$31,560</td>
-              </tr>
-              <tr className="border-t border-[#2b2d31] hover:bg-[#2a2d32]">
-                <td className="p-2 border-r border-[#2b2d31]">2026-01-15</td>
-                <td className="p-2 border-r border-[#2b2d31] font-bold text-[#ffd700] bg-[#ffd700]/10">1st</td>
-                <td className="p-2 border-r border-[#2b2d31]">S-Tier</td>
-                <td className="p-2 border-r border-[#2b2d31] liqui-link text-white">MPL ASEAN Champions Cup</td>
-                <td className="p-2 border-r border-[#2b2d31]">TLID</td>
-                <td className="p-2 border-r border-[#2b2d31] text-center">4 : 1</td>
-                <td className="p-2 text-right font-mono">$100,000</td>
-              </tr>
-              <tr className="border-t border-[#2b2d31] hover:bg-[#2a2d32]">
-                <td className="p-2 border-r border-[#2b2d31]">2025-12-23</td>
-                <td className="p-2 border-r border-[#2b2d31] font-bold text-[#ffd700] bg-[#ffd700]/10">1st</td>
-                <td className="p-2 border-r border-[#2b2d31]">S-Tier</td>
-                <td className="p-2 border-r border-[#2b2d31] liqui-link text-white">Games of the Future 2025</td>
-                <td className="p-2 border-r border-[#2b2d31]">TLID</td>
-                <td className="p-2 border-r border-[#2b2d31] text-center">3 : 0</td>
-                <td className="p-2 text-right font-mono">$1,000,000</td>
-              </tr>
-              <tr className="border-t border-[#2b2d31] hover:bg-[#2a2d32]">
-                <td className="p-2 border-r border-[#2b2d31]">2025-09-07</td>
-                <td className="p-2 border-r border-[#2b2d31] font-bold text-[#ffd700] bg-[#ffd700]/10">1st</td>
-                <td className="p-2 border-r border-[#2b2d31]">A-Tier</td>
-                <td className="p-2 border-r border-[#2b2d31] liqui-link text-white">APAC Predator MLBB Cup 2025</td>
-                <td className="p-2 border-r border-[#2b2d31]">TLID</td>
-                <td className="p-2 border-r border-[#2b2d31] text-center">3 : 2</td>
-                <td className="p-2 text-right font-mono">$65,000</td>
-              </tr>
-              <tr className="border-t border-[#2b2d31] hover:bg-[#2a2d32]">
-                <td className="p-2 border-r border-[#2b2d31]">2025-05-18</td>
-                <td className="p-2 border-r border-[#2b2d31] font-bold text-[#ffd700] bg-[#ffd700]/10">1st</td>
-                <td className="p-2 border-r border-[#2b2d31]">B-Tier</td>
-                <td className="p-2 border-r border-[#2b2d31] liqui-link text-white">MDL Philippines Season 5</td>
-                <td className="p-2 border-r border-[#2b2d31]">TLAC</td>
-                <td className="p-2 border-r border-[#2b2d31] text-center">4 : 0</td>
-                <td className="p-2 text-right font-mono">$20,000</td>
-              </tr>
+              {ACHIEVEMENTS.map((item) => (
+                <tr key={`${item.date}-${item.tournament}`} className="border-t border-[#2b2d31] even:bg-[#22252a] hover:bg-[#2a2d32] transition-colors">
+                  <td className="p-2 border-r border-[#2b2d31] whitespace-nowrap tabular-nums">{item.date}</td>
+                  <td className={`p-2 border-r border-[#2b2d31] text-center font-bold whitespace-nowrap ${item.placeClass}`}>
+                    {item.place}
+                  </td>
+                  <td className="p-2 border-r border-[#2b2d31] whitespace-nowrap">{item.tier}</td>
+                  <td className="p-2 border-r border-[#2b2d31] liqui-link text-white whitespace-nowrap">{item.tournament}</td>
+                  <td className="p-2 border-r border-[#2b2d31] whitespace-nowrap">
+                    <div className="flex items-center justify-between gap-2 min-w-[78px]">
+                      <span className="liqui-link">{item.team}</span>
+                      <span className="inline-flex h-5 w-6 shrink-0 items-center justify-center">
+                        <img
+                          src={item.teamLogo}
+                          alt={item.team}
+                          className="max-h-5 max-w-6 w-auto object-contain"
+                        />
+                      </span>
+                    </div>
+                  </td>
+                  <td className="p-2 border-r border-[#2b2d31] whitespace-nowrap">
+                    <div className="grid grid-cols-[34px_26px_1fr] items-center gap-2 min-w-[138px]">
+                      <span className="text-center font-medium text-white tabular-nums">{item.score}</span>
+                      <span className="inline-flex h-5 w-6 shrink-0 items-center justify-center">
+                        <img
+                          src={item.opponentLogo}
+                          alt={item.opponent}
+                          className="max-h-5 max-w-6 w-auto object-contain"
+                        />
+                      </span>
+                      <span className="liqui-link">{item.opponent}</span>
+                    </div>
+                  </td>
+                  <td className="p-2 text-right font-medium tabular-nums text-gray-200 whitespace-nowrap">{item.prize}</td>
+                </tr>
+              ))}
             </tbody>
           </table>
         </div>
