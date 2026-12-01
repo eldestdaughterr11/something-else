@@ -2,6 +2,19 @@ import React from 'react';
 
 const ACHIEVEMENTS = [
   {
+    date: '2026-10-25',
+    place: '2nd',
+    placeClass: 'text-[#c0c0c0] bg-[#c0c0c0]/10',
+    tier: 'A-Tier',
+    tournament: 'MPL Philippines Season 18',
+    team: 'FLCN',
+    teamLogo: '/logos/falcons.png',
+    score: '2 : 4',
+    opponent: 'RORA',
+    opponentLogo: '/logos/rora.png',
+    prize: '$30,960',
+  },
+  {
     date: '2026-08-01',
     place: '4th',
     placeClass: 'text-[#cd7f32] bg-[#cd7f32]/10',
